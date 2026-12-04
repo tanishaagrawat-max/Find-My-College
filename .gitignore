@@ -1,0 +1,13 @@
+# NetBeans files
+/build/
+/dist/
+/nbproject/private/
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# Environment and secret files
+.env
